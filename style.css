@@ -141,6 +141,7 @@ h1 {
     border-radius: 12px;
     display: flex;
     align-items: center;
+    justify-content: center;
     font-weight: 800;
     font-size: 0.85rem;
     flex-shrink: 0;
